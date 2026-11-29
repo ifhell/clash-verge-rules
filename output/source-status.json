@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-29T02:03:45.320445+00:00",
+  "generated_at": "2026-11-29T10:20:00.763960+00:00",
   "proxy_count": 1000,
-  "checked": 6801,
-  "unavailable_count": 3487,
-  "kept_on_refused": 387,
+  "checked": 6139,
+  "unavailable_count": 3099,
+  "kept_on_refused": 396,
   "regions": {
-    "港台": 22,
-    "东南亚": 100,
-    "日韩": 39,
+    "港台": 24,
+    "东南亚": 41,
+    "日韩": 46,
     "美加": 100,
-    "澳大利亚": 3,
-    "法国": 64,
-    "英国": 28,
-    "德国": 55,
-    "荷兰": 83,
+    "澳大利亚": 10,
+    "法国": 40,
+    "英国": 20,
+    "德国": 42,
+    "荷兰": 62,
     "罗马尼亚": 0,
-    "西班牙": 16,
-    "其他": 490
+    "西班牙": 12,
+    "其他": 603
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
       "ok": true,
-      "received": 1394,
-      "added": 1394,
-      "unavailable": 533
+      "received": 451,
+      "added": 451,
+      "unavailable": 135
     },
     {
       "name": "PuddinCat/BestClash",
@@ -41,14 +41,14 @@
       "ok": true,
       "received": 1751,
       "added": 1751,
-      "unavailable": 132
+      "unavailable": 135
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
-      "received": 23,
-      "added": 23,
+      "received": 24,
+      "added": 24,
       "unavailable": 0
     },
     {
@@ -65,7 +65,7 @@
       "ok": true,
       "received": 365,
       "added": 365,
-      "unavailable": 17
+      "unavailable": 37
     },
     {
       "name": "anaer/Sub",
@@ -73,14 +73,14 @@
       "ok": true,
       "received": 1796,
       "added": 1796,
-      "unavailable": 938
+      "unavailable": 936
     },
     {
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
-      "received": 30,
-      "added": 30,
+      "received": 7,
+      "added": 7,
       "unavailable": 0
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1858
+      "unavailable": 1847
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
