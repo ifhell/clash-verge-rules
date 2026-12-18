@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-17T22:49:16.619481+00:00",
+  "generated_at": "2026-12-18T02:17:17.381386+00:00",
   "proxy_count": 1000,
-  "checked": 6958,
-  "unavailable_count": 2978,
-  "kept_on_refused": 377,
+  "checked": 7037,
+  "unavailable_count": 3011,
+  "kept_on_refused": 356,
   "regions": {
-    "港台": 19,
+    "港台": 20,
     "东南亚": 100,
-    "日韩": 46,
+    "日韩": 47,
     "美加": 100,
     "澳大利亚": 12,
-    "法国": 46,
-    "英国": 30,
+    "法国": 47,
+    "英国": 31,
     "德国": 100,
-    "荷兰": 87,
+    "荷兰": 88,
     "罗马尼亚": 1,
-    "西班牙": 23,
-    "其他": 436
+    "西班牙": 24,
+    "其他": 430
   },
   "sources": [
     {
@@ -25,7 +25,7 @@
       "ok": true,
       "received": 2062,
       "added": 2062,
-      "unavailable": 152
+      "unavailable": 155
     },
     {
       "name": "PuddinCat/BestClash",
@@ -39,8 +39,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1962,
-      "added": 1962,
+      "received": 1955,
+      "added": 1955,
       "unavailable": 1
     },
     {
@@ -49,7 +49,7 @@
       "ok": true,
       "received": 31,
       "added": 31,
-      "unavailable": 2
+      "unavailable": 4
     },
     {
       "name": "vxiaov/free_proxies",
@@ -63,9 +63,9 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 421,
-      "added": 421,
-      "unavailable": 6
+      "received": 420,
+      "added": 420,
+      "unavailable": 5
     },
     {
       "name": "anaer/Sub",
@@ -73,7 +73,7 @@
       "ok": true,
       "received": 1796,
       "added": 1796,
-      "unavailable": 955
+      "unavailable": 963
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -97,7 +97,7 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1849
+      "unavailable": 1870
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
