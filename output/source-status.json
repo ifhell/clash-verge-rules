@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-19T12:14:19.297406+00:00",
+  "generated_at": "2026-12-19T17:38:10.410918+00:00",
   "proxy_count": 1000,
-  "checked": 7507,
-  "unavailable_count": 2730,
-  "kept_on_refused": 354,
+  "checked": 7006,
+  "unavailable_count": 2919,
+  "kept_on_refused": 330,
   "regions": {
-    "港台": 10,
-    "东南亚": 12,
-    "日韩": 39,
+    "港台": 9,
+    "东南亚": 8,
+    "日韩": 36,
     "美加": 100,
     "澳大利亚": 3,
-    "法国": 61,
-    "英国": 52,
-    "德国": 81,
+    "法国": 60,
+    "英国": 43,
+    "德国": 89,
     "荷兰": 91,
     "罗马尼亚": 0,
-    "西班牙": 28,
-    "其他": 523
+    "西班牙": 29,
+    "其他": 532
   },
   "sources": [
     {
@@ -39,8 +39,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1991,
-      "added": 1991,
+      "received": 1993,
+      "added": 1993,
       "unavailable": 0
     },
     {
@@ -49,7 +49,7 @@
       "ok": true,
       "received": 20,
       "added": 20,
-      "unavailable": 0
+      "unavailable": 1
     },
     {
       "name": "vxiaov/free_proxies",
@@ -71,9 +71,9 @@
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 2514,
-      "added": 2514,
-      "unavailable": 780
+      "received": 1796,
+      "added": 1796,
+      "unavailable": 964
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -87,9 +87,9 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 241,
-      "added": 241,
-      "unavailable": 0
+      "received": 237,
+      "added": 237,
+      "unavailable": 1
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -97,14 +97,14 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1878
+      "unavailable": 1881
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 241,
-      "added": 241,
+      "received": 255,
+      "added": 255,
       "unavailable": 0
     }
   ]
