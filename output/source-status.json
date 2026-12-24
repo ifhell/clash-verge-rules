@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-24T11:27:50.598619+00:00",
+  "generated_at": "2026-12-24T18:43:56.108893+00:00",
   "proxy_count": 1000,
-  "checked": 8150,
-  "unavailable_count": 2715,
-  "kept_on_refused": 359,
+  "checked": 8140,
+  "unavailable_count": 2789,
+  "kept_on_refused": 348,
   "regions": {
-    "港台": 12,
+    "港台": 10,
     "东南亚": 11,
-    "日韩": 41,
+    "日韩": 43,
     "美加": 100,
-    "澳大利亚": 5,
-    "法国": 72,
-    "英国": 78,
+    "澳大利亚": 3,
+    "法国": 78,
+    "英国": 67,
     "德国": 100,
-    "荷兰": 100,
+    "荷兰": 98,
     "罗马尼亚": 0,
-    "西班牙": 32,
-    "其他": 449
+    "西班牙": 30,
+    "其他": 460
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
       "ok": true,
-      "received": 2629,
-      "added": 2629,
-      "unavailable": 40
+      "received": 2573,
+      "added": 2573,
+      "unavailable": 59
     },
     {
       "name": "PuddinCat/BestClash",
@@ -39,8 +39,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1995,
-      "added": 1995,
+      "received": 1994,
+      "added": 1994,
       "unavailable": 1
     },
     {
@@ -49,7 +49,7 @@
       "ok": true,
       "received": 48,
       "added": 48,
-      "unavailable": 6
+      "unavailable": 9
     },
     {
       "name": "vxiaov/free_proxies",
@@ -63,17 +63,17 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 321,
-      "added": 321,
-      "unavailable": 28
+      "received": 380,
+      "added": 380,
+      "unavailable": 36
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 2454,
-      "added": 2454,
-      "unavailable": 739
+      "received": 2464,
+      "added": 2464,
+      "unavailable": 778
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -87,9 +87,9 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 209,
-      "added": 209,
-      "unavailable": 2
+      "received": 228,
+      "added": 228,
+      "unavailable": 0
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -97,7 +97,7 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1886
+      "unavailable": 1893
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
