@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-26T18:04:45.936739+00:00",
+  "generated_at": "2026-12-26T21:46:17.053985+00:00",
   "proxy_count": 1000,
-  "checked": 6502,
-  "unavailable_count": 2309,
+  "checked": 6498,
+  "unavailable_count": 2313,
   "kept_on_refused": 188,
   "regions": {
     "港台": 5,
-    "东南亚": 15,
-    "日韩": 31,
+    "东南亚": 16,
+    "日韩": 45,
     "美加": 100,
-    "澳大利亚": 2,
-    "法国": 86,
+    "澳大利亚": 3,
+    "法国": 81,
     "英国": 100,
     "德国": 100,
-    "荷兰": 68,
+    "荷兰": 57,
     "罗马尼亚": 0,
-    "西班牙": 28,
-    "其他": 465
+    "西班牙": 24,
+    "其他": 469
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
       "ok": true,
-      "received": 2860,
-      "added": 2860,
-      "unavailable": 91
+      "received": 2796,
+      "added": 2796,
+      "unavailable": 88
     },
     {
       "name": "PuddinCat/BestClash",
@@ -49,7 +49,7 @@
       "ok": true,
       "received": 46,
       "added": 46,
-      "unavailable": 6
+      "unavailable": 9
     },
     {
       "name": "vxiaov/free_proxies",
@@ -65,7 +65,7 @@
       "ok": true,
       "received": 554,
       "added": 554,
-      "unavailable": 136
+      "unavailable": 135
     },
     {
       "name": "anaer/Sub",
@@ -81,15 +81,15 @@
       "ok": true,
       "received": 30,
       "added": 30,
-      "unavailable": 5
+      "unavailable": 4
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 56,
-      "added": 56,
-      "unavailable": 0
+      "received": 220,
+      "added": 220,
+      "unavailable": 1
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -97,7 +97,7 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1901
+      "unavailable": 1906
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
