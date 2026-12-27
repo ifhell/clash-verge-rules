@@ -1,63 +1,58 @@
 {
-  "generated_at": "2026-12-27T01:29:44.563723+00:00",
-  "proxy_count": 1000,
-  "checked": 6750,
-  "unavailable_count": 2324,
-  "kept_on_refused": 186,
+  "generated_at": "2026-12-27T08:45:39.635855+00:00",
+  "proxy_count": 381,
+  "checked": 603,
+  "unavailable_count": 222,
+  "kept_on_refused": 11,
   "regions": {
-    "港台": 11,
-    "东南亚": 26,
-    "日韩": 48,
-    "美加": 100,
-    "澳大利亚": 3,
-    "法国": 100,
-    "英国": 100,
-    "德国": 100,
-    "荷兰": 100,
+    "港台": 9,
+    "东南亚": 28,
+    "日韩": 28,
+    "美加": 51,
+    "澳大利亚": 2,
+    "法国": 24,
+    "英国": 19,
+    "德国": 29,
+    "荷兰": 18,
     "罗马尼亚": 0,
-    "西班牙": 28,
-    "其他": 384
+    "西班牙": 11,
+    "其他": 162
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
-      "ok": true,
-      "received": 3056,
-      "added": 3056,
-      "unavailable": 88
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "unavailable": 0
     },
     {
       "name": "PuddinCat/BestClash",
       "url": "https://raw.githubusercontent.com/PuddinCat/BestClash/main/proxies.yaml",
-      "ok": true,
-      "received": 16,
-      "added": 16,
-      "unavailable": 2
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "unavailable": 0
     },
     {
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
-      "ok": true,
-      "received": 1994,
-      "added": 1994,
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "unavailable": 0
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
-      "ok": true,
-      "received": 46,
-      "added": 46,
-      "unavailable": 11
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "unavailable": 0
     },
     {
       "name": "vxiaov/free_proxies",
       "url": "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
-      "ok": true,
-      "received": 28,
-      "added": 28,
-      "unavailable": 11
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "unavailable": 0
     },
     {
       "name": "ermaozi/get_subscribe",
@@ -65,15 +60,14 @@
       "ok": true,
       "received": 598,
       "added": 598,
-      "unavailable": 138
+      "unavailable": 217
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
-      "ok": true,
-      "received": 269,
-      "added": 269,
-      "unavailable": 157
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "unavailable": 0
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -86,25 +80,22 @@
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
-      "ok": true,
-      "received": 220,
-      "added": 220,
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "unavailable": 0
     },
     {
       "name": "NiceVPN123/NiceVPN",
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
-      "ok": true,
-      "received": 3646,
-      "added": 3646,
-      "unavailable": 1912
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "unavailable": 0
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
-      "ok": true,
-      "received": 210,
-      "added": 210,
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached",
       "unavailable": 0
     }
   ]
