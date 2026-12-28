@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T01:02:22.487808+00:00",
+  "generated_at": "2026-12-28T08:03:18.843193+00:00",
   "proxy_count": 1000,
   "checked": 6724,
-  "unavailable_count": 2253,
-  "kept_on_refused": 195,
+  "unavailable_count": 2276,
+  "kept_on_refused": 189,
   "regions": {
-    "港台": 12,
-    "东南亚": 26,
+    "港台": 11,
+    "东南亚": 23,
     "日韩": 37,
     "美加": 100,
     "澳大利亚": 1,
@@ -16,7 +16,7 @@
     "荷兰": 100,
     "罗马尼亚": 2,
     "西班牙": 29,
-    "其他": 393
+    "其他": 397
   },
   "sources": [
     {
@@ -25,7 +25,7 @@
       "ok": true,
       "received": 3092,
       "added": 3092,
-      "unavailable": 96
+      "unavailable": 98
     },
     {
       "name": "PuddinCat/BestClash",
@@ -39,17 +39,17 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1996,
-      "added": 1996,
-      "unavailable": 1
+      "received": 1995,
+      "added": 1995,
+      "unavailable": 2
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
-      "received": 50,
-      "added": 50,
-      "unavailable": 3
+      "received": 42,
+      "added": 42,
+      "unavailable": 2
     },
     {
       "name": "vxiaov/free_proxies",
@@ -65,7 +65,7 @@
       "ok": true,
       "received": 608,
       "added": 608,
-      "unavailable": 145
+      "unavailable": 154
     },
     {
       "name": "anaer/Sub",
@@ -73,7 +73,7 @@
       "ok": true,
       "received": 228,
       "added": 228,
-      "unavailable": 81
+      "unavailable": 84
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -97,14 +97,14 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1908
+      "unavailable": 1917
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 229,
-      "added": 229,
+      "received": 228,
+      "added": 228,
       "unavailable": 0
     }
   ]
