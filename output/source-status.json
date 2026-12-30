@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-29T18:49:07.504002+00:00",
+  "generated_at": "2026-12-30T00:36:05.153610+00:00",
   "proxy_count": 1000,
-  "checked": 7845,
-  "unavailable_count": 2890,
-  "kept_on_refused": 285,
+  "checked": 7699,
+  "unavailable_count": 2873,
+  "kept_on_refused": 288,
   "regions": {
-    "港台": 20,
-    "东南亚": 17,
-    "日韩": 47,
+    "港台": 11,
+    "东南亚": 24,
+    "日韩": 36,
     "美加": 100,
-    "澳大利亚": 2,
+    "澳大利亚": 1,
     "法国": 100,
     "英国": 100,
     "德国": 100,
     "荷兰": 100,
     "罗马尼亚": 0,
     "西班牙": 20,
-    "其他": 394
+    "其他": 408
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
       "ok": true,
-      "received": 3165,
-      "added": 3165,
-      "unavailable": 87
+      "received": 2989,
+      "added": 2989,
+      "unavailable": 86
     },
     {
       "name": "PuddinCat/BestClash",
@@ -63,9 +63,9 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 601,
-      "added": 601,
-      "unavailable": 150
+      "received": 576,
+      "added": 576,
+      "unavailable": 136
     },
     {
       "name": "anaer/Sub",
@@ -73,7 +73,7 @@
       "ok": true,
       "received": 1223,
       "added": 1223,
-      "unavailable": 724
+      "unavailable": 722
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -87,8 +87,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 193,
-      "added": 193,
+      "received": 189,
+      "added": 189,
       "unavailable": 0
     },
     {
@@ -103,8 +103,8 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 193,
-      "added": 193,
+      "received": 189,
+      "added": 189,
       "unavailable": 0
     }
   ]
