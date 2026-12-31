@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-31T10:46:34.860972+00:00",
+  "generated_at": "2026-12-31T18:42:34.254681+00:00",
   "proxy_count": 1000,
-  "checked": 8957,
-  "unavailable_count": 2700,
-  "kept_on_refused": 322,
+  "checked": 8248,
+  "unavailable_count": 2702,
+  "kept_on_refused": 313,
   "regions": {
     "港台": 8,
-    "东南亚": 19,
-    "日韩": 42,
+    "东南亚": 14,
+    "日韩": 40,
     "美加": 100,
     "澳大利亚": 2,
     "法国": 100,
     "英国": 100,
     "德国": 100,
     "荷兰": 100,
-    "罗马尼亚": 0,
-    "西班牙": 19,
-    "其他": 410
+    "罗马尼亚": 1,
+    "西班牙": 20,
+    "其他": 415
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
       "ok": true,
-      "received": 3831,
-      "added": 3831,
-      "unavailable": 100
+      "received": 3062,
+      "added": 3062,
+      "unavailable": 88
     },
     {
       "name": "PuddinCat/BestClash",
@@ -41,7 +41,7 @@
       "ok": true,
       "received": 1995,
       "added": 1995,
-      "unavailable": 39
+      "unavailable": 40
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -49,7 +49,7 @@
       "ok": true,
       "received": 26,
       "added": 26,
-      "unavailable": 3
+      "unavailable": 6
     },
     {
       "name": "vxiaov/free_proxies",
@@ -63,17 +63,17 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 527,
-      "added": 527,
-      "unavailable": 149
+      "received": 525,
+      "added": 525,
+      "unavailable": 152
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 1901,
-      "added": 1901,
-      "unavailable": 494
+      "received": 1869,
+      "added": 1869,
+      "unavailable": 500
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -81,14 +81,14 @@
       "ok": true,
       "received": 30,
       "added": 30,
-      "unavailable": 7
+      "unavailable": 6
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 159,
-      "added": 159,
+      "received": 161,
+      "added": 161,
       "unavailable": 0
     },
     {
@@ -97,14 +97,14 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1895
+      "unavailable": 1897
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 159,
-      "added": 159,
+      "received": 162,
+      "added": 162,
       "unavailable": 0
     }
   ]
