@@ -1,30 +1,30 @@
 {
-  "generated_at": "2027-01-01T08:12:49.928942+00:00",
+  "generated_at": "2027-01-01T17:21:56.472895+00:00",
   "proxy_count": 1000,
-  "checked": 9420,
-  "unavailable_count": 2694,
-  "kept_on_refused": 317,
+  "checked": 8343,
+  "unavailable_count": 2686,
+  "kept_on_refused": 323,
   "regions": {
-    "港台": 7,
-    "东南亚": 22,
-    "日韩": 48,
+    "港台": 5,
+    "东南亚": 16,
+    "日韩": 40,
     "美加": 100,
     "澳大利亚": 1,
     "法国": 100,
     "英国": 100,
     "德国": 100,
-    "荷兰": 100,
-    "罗马尼亚": 0,
-    "西班牙": 22,
-    "其他": 400
+    "荷兰": 67,
+    "罗马尼亚": 1,
+    "西班牙": 21,
+    "其他": 449
   },
   "sources": [
     {
       "name": "cbusifabcap/daily_free_vpn",
       "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
       "ok": true,
-      "received": 4439,
-      "added": 4439,
+      "received": 3118,
+      "added": 3118,
       "unavailable": 89
     },
     {
@@ -41,7 +41,7 @@
       "ok": true,
       "received": 1995,
       "added": 1995,
-      "unavailable": 40
+      "unavailable": 41
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -63,9 +63,9 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 557,
-      "added": 557,
-      "unavailable": 150
+      "received": 535,
+      "added": 535,
+      "unavailable": 152
     },
     {
       "name": "anaer/Sub",
@@ -73,7 +73,7 @@
       "ok": true,
       "received": 1869,
       "added": 1869,
-      "unavailable": 496
+      "unavailable": 492
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -87,8 +87,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 175,
-      "added": 175,
+      "received": 169,
+      "added": 169,
       "unavailable": 0
     },
     {
@@ -97,7 +97,7 @@
       "ok": true,
       "received": 3646,
       "added": 3646,
-      "unavailable": 1900
+      "unavailable": 1893
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
