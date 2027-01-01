@@ -3150,6 +3150,14 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇫🇷FR_20|586KB/s|M003-260806
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇮🇹IT_11|522KB/s|A001-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -4915,6 +4923,14 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇫🇷FR_84|581KB/s|M003-260806
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.89
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇬🇧GB_107|600KB/s|M003-260806
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5325,22 +5341,6 @@ proxies:
   port: 19999
   server: 151.242.31.126
   sub_tag: C001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_103|585KB/s|M003-260806
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.89
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_104|582KB/s|M003-260806
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.2
-  sub_tag: M003-260806
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5995,6 +5995,17 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
+  name: 🇯🇵JP_101|581KB/s|M003-260806
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: 193.123.160.109
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
   name: ❓Other_8|821KB/s|M003-260806
   network: ws
   port: 8443
@@ -6428,29 +6439,6 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇳🇱NL_1|1.7MB/s
-  type: vmess
-  network: tcp
-  server: 82.23.165.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- alterId: "0"
-  cipher: auto
-  name: 🇧🇬BG_1|1.1MB/s
-  network: tcp
-  port: 1270
-  server: 82.22.99.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - name: hysteria2-2169104339
   password: oracle_hy2_pass_2026
   port: 8443
@@ -8554,6 +8542,13 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: vless-2150513212
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  type: vless
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: vless-2190421551
@@ -10708,6 +10703,7 @@ proxy-groups:
   - 🇲🇽MX_18|1.1MB/s|C001-260618
   - 🇩🇪DE_53|561KB/s|B007-260618
   - 🇳🇱NL_23|576KB/s|B007-260618
+  - 🇫🇷FR_20|586KB/s|M003-260806
   - 🇮🇹IT_11|522KB/s|A001-260618
   - 🇫🇷FR_21|572KB/s|M003-260806
   - 🇮🇹IT_12|515KB/s|A001-260618
@@ -10914,6 +10910,7 @@ proxy-groups:
   - 🇫🇷FR_81|586KB/s|M003-260806
   - 🇫🇷FR_82|574KB/s|M003-260806
   - 🇫🇷FR_83|577KB/s|M003-260806
+  - 🇫🇷FR_84|581KB/s|M003-260806
   - 🇬🇧GB_107|600KB/s|M003-260806
   - 🇬🇧GB_108|604KB/s|M003-260806
   - 🇫🇷FR_85|587KB/s|M003-260806
@@ -10962,8 +10959,6 @@ proxy-groups:
   - 🇩🇪DE_92|566KB/s|M003-260806
   - 🇫🇷FR_102|568KB/s|A004-260618
   - 🇩🇪DE_94|546KB/s|C001-260618
-  - 🇫🇷FR_103|585KB/s|M003-260806
-  - 🇫🇷FR_104|582KB/s|M003-260806
   - 🇮🇹IT_31|527KB/s|M003-260806
   - 🇳🇱NL_52|542KB/s|A003-260618
   - 🇦🇺AU_1|528KB/s|A004-260618
@@ -11035,6 +11030,7 @@ proxy-groups:
   - 🇯🇵JP_98|713KB/s|B007-260618
   - 🇯🇵JP_100|661KB/s|M003-260806
   - 🇮🇹IT_36|534KB/s|M003-260806
+  - 🇯🇵JP_101|581KB/s|M003-260806
   - ❓Other_8|821KB/s|M003-260806
   - nl|5013|puddincat07@Telegram
   - xx|14f5|puddincat07@Telegram
@@ -11067,8 +11063,6 @@ proxy-groups:
   - 🇵🇱 波兰 | POL
   - 🇸🇬 新加坡 | SGP 2
   - 🇸🇬 新加坡 | SGP 3
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇧🇬BG_1|1.1MB/s
   - hysteria2-2169104339
   - hysteria2-2219622599
   - hysteria2-1832880265
@@ -11247,6 +11241,7 @@ proxy-groups:
   - vless-2178133237
   - vless-2212930073
   - vless-2207880595
+  - vless-2150513212
   - vless-2190421551
   - vless-2184066744
   - vless-2180369046
@@ -11713,6 +11708,7 @@ proxy-groups:
   - 🇲🇽MX_18|1.1MB/s|C001-260618
   - 🇩🇪DE_53|561KB/s|B007-260618
   - 🇳🇱NL_23|576KB/s|B007-260618
+  - 🇫🇷FR_20|586KB/s|M003-260806
   - 🇮🇹IT_11|522KB/s|A001-260618
   - 🇫🇷FR_21|572KB/s|M003-260806
   - 🇮🇹IT_12|515KB/s|A001-260618
@@ -11919,6 +11915,7 @@ proxy-groups:
   - 🇫🇷FR_81|586KB/s|M003-260806
   - 🇫🇷FR_82|574KB/s|M003-260806
   - 🇫🇷FR_83|577KB/s|M003-260806
+  - 🇫🇷FR_84|581KB/s|M003-260806
   - 🇬🇧GB_107|600KB/s|M003-260806
   - 🇬🇧GB_108|604KB/s|M003-260806
   - 🇫🇷FR_85|587KB/s|M003-260806
@@ -11967,8 +11964,6 @@ proxy-groups:
   - 🇩🇪DE_92|566KB/s|M003-260806
   - 🇫🇷FR_102|568KB/s|A004-260618
   - 🇩🇪DE_94|546KB/s|C001-260618
-  - 🇫🇷FR_103|585KB/s|M003-260806
-  - 🇫🇷FR_104|582KB/s|M003-260806
   - 🇮🇹IT_31|527KB/s|M003-260806
   - 🇳🇱NL_52|542KB/s|A003-260618
   - 🇦🇺AU_1|528KB/s|A004-260618
@@ -12040,6 +12035,7 @@ proxy-groups:
   - 🇯🇵JP_98|713KB/s|B007-260618
   - 🇯🇵JP_100|661KB/s|M003-260806
   - 🇮🇹IT_36|534KB/s|M003-260806
+  - 🇯🇵JP_101|581KB/s|M003-260806
   - ❓Other_8|821KB/s|M003-260806
   - nl|5013|puddincat07@Telegram
   - xx|14f5|puddincat07@Telegram
@@ -12072,8 +12068,6 @@ proxy-groups:
   - 🇵🇱 波兰 | POL
   - 🇸🇬 新加坡 | SGP 2
   - 🇸🇬 新加坡 | SGP 3
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇧🇬BG_1|1.1MB/s
   - hysteria2-2169104339
   - hysteria2-2219622599
   - hysteria2-1832880265
@@ -12252,6 +12246,7 @@ proxy-groups:
   - vless-2178133237
   - vless-2212930073
   - vless-2207880595
+  - vless-2150513212
   - vless-2190421551
   - vless-2184066744
   - vless-2180369046
